@@ -1,0 +1,52 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "source": "https://www.google.com/maps?cid=8820365389187156052",
+    "method": "Direct public Google Maps verification",
+    "publicH1": "饗応 元(キョウオウ ハジメ)",
+    "checkedDate": "2026-12-03",
+    "weeklyHours": {
+      "日曜日の営業時間": "00:00-02:00",
+      "月曜日の営業時間": "18:00-24:00",
+      "火曜日の営業時間": "00:00-02:00, 18:00-24:00",
+      "水曜日の営業時間": "00:00-02:00, 18:00-24:00",
+      "木曜日の営業時間": "00:00-02:00, 18:00-24:00",
+      "金曜日の営業時間": "00:00-02:00, 18:00-24:00",
+      "土曜日の営業時間": "00:00-02:00, 18:00-24:00"
+    }
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=8820365389187156052",
+    "https://kyouou-hajime.github.io/",
+    "https://kyouou-hajime.github.io/menu.html",
+    "https://kyouou-hajime.github.io/faq.html",
+    "https://tabelog.com/kyoto/A2601/A260202/26033510/",
+    "https://tabelog.com/kyoto/A2601/A260202/26033510/dtlmenu/",
+    "https://res-reserve.com/ja/restaurants/kyouou-hajime-japanesesake",
+    "https://www.instagram.com/kyouou.hajime/"
+  ],
+  "photoSource": {
+    "folder": "10CYsKKHua4IsJI4SEmE8dYVaIn_w9uKA",
+    "hero": {
+      "driveId": "1yNz5PmL741qngH2SiO0WEmTrTf9c6Nq5",
+      "title": "EB489399-0897-43C9-90D6-6501A3F6F9AE.jpeg",
+      "width": 1170,
+      "height": 1170
+    },
+    "detail": {
+      "driveId": "1Y1ChGQ6YRwnzYaBvaYj1peCJbTLMT9go",
+      "title": "FEFBEDD9-7F42-4FAE-ADEC-F6157772C712.jpeg",
+      "width": 1170,
+      "height": 1170
+    }
+  },
+  "omissions": [
+    "Google店名はbrowser-maps.json index48の公開H1「饗応 元(キョウオウ ハジメ)」をそのまま採用。管理画面名や既存サイトの略称を採用しない。",
+    "Google CSVは月〜土18〜翌2時だが、公式の現行トップ・FAQと店舗管理食べログでは23時以降は条件付き。日英とも18時開店・予約なし最終23時・23時までの電話予約で営業状況により最長翌2時と明示。",
+    "水曜担々麺ランチ休止、最終日曜昼飲み終了を公式FAQで確認。過去Google投稿のランチ時刻は掲載しない。",
+    "酒匠・唎酒師は公式と店舗管理食べログに自己紹介があるが、資格証明自体の独立照合はしていないため、公開本文では資格の主張を使わない。",
+    "食べログのサービス料5%と現金キャッシュバック記載は、割引率や適用方法が未確定なので現金割引額を記載しない。ResReserveコース金額の税込・サービス料の内訳を確定できないためコース価格は掲載せず予約先に案内。",
+    "別所有の既存Vercelサイトは更新しない。新規独立slugはkyouou-hajime-kyoto。無料デプロイ上限によりソース準備・公開待ち対象。"
+  ]
+}
